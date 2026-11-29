@@ -4,7 +4,24 @@
         grid-template-rows: minmax(60px, auto) 1fr auto;
         min-block-size: 100vh;
     }
-    main{
-        flex: 1;
+    
+
+    :where(.container){
+        max-inline-size: var(--container-md);
+        margin-inline: auto;
+        padding-inline: clamp(var(--container-gutter-min), 4vw, var(--container-gutter-max));
+        inline-size: 100%;
+    }
+    :where(.container-full){
+        max-inline-size: unset;
+    }
+    :where(.container--xs){
+        max-inline-size: var(--container-xs);
+    }
+    :where(.container--sm){
+        max-inline-size: var(--container-sm);
+    }
+    :where(.container--lg){
+        max-inline-size: var(--container-lg);
     }
 }
