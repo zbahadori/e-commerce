@@ -1,0 +1,27 @@
+@layer theme {
+    /* Primitive Variables */
+    :root{
+
+        --clb-blue: oklch(55.057% 0.17032 259.748);
+         
+        --clb-pink: oklch(0.67 0.20 17.35/1); 
+        --clb-red: oklch(0.63 0.22 25.95/1); 
+        --clb-yellow: oklch(0.76 0.16 57.71 /1); 
+        --clb-green: oklch(0.68 0.15 154.01 /1); 
+        --clb-black: oklch(0 0 0); 
+        --clb-white: oklch(1 0 0 /1); 
+        --clb-gray: oklch(0.55 0.02 264.40 / 1); 
+    }
+    /* Semantic Variables */
+   :root{
+
+        --clb-primary: var(--clb-pink); 
+        --clb-secondary: var(--clb-gray); 
+        --clb-success: var(--clb-green); 
+        --clb-info: var(--clb-blue); 
+        --clb-warning: var(--clb-yellow); 
+        --clb-danger: var(--clb-red); 
+        --clb-light: var(--clb-white); 
+        --clb-dark: var(--clb-black); 
+    }
+}
