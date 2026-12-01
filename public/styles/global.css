@@ -1,0 +1,15 @@
+@layer global {
+    :root {
+        @media (min-width: 375px) {
+            --font-size-base: clamp(var(--font-size-base-min),calc(var(--font-size-base-min) + 0.20vw), var(--font-size-base-mid));
+        }
+
+        @media (min-width: 1024px) {
+            --font-size-base: clamp(var(--font-size-base-mid),calc(var(--font-size-base-min) + 0.18vw), var(--font-size-base-max));
+        }
+    }
+
+    body {
+        font-size: var(--font-size-base);
+    }
+}
