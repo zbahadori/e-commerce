@@ -7,20 +7,28 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
+    "generate-icons" : "node public/build/icon-fonts.js",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build"
   },
   "devDependencies": {
-    "vite": "^8.4.0",
-    "storybook": "^10.6.9",
-    "@storybook/html-vite": "^10.6.9",
     "@chromatic-com/storybook": "latest",
-    "@storybook/addon-vitest": "^10.6.9",
     "@storybook/addon-a11y": "^10.6.9",
     "@storybook/addon-docs": "^10.6.9",
-    "vitest": "latest",
+    "@storybook/addon-vitest": "^10.6.9",
+    "@storybook/html-vite": "^10.6.9",
     "@vitest/browser-playwright": "latest",
     "@vitest/coverage-v8": "latest",
-    "playwright": "latest"
+    "playwright": "latest",
+    "storybook": "^10.6.9",
+    "vite": "^8.4.0",
+    "vitest": "latest"
+  },
+  "dependencies": {
+    "@twbs/fantasticon": "^3.1.0",
+    "chalk": "^6.0.1",
+    "cssnano": "^8.0.10",
+    "fs-extra": "^11.4.1",
+    "svgo": "^4.1.0"
   }
 }
