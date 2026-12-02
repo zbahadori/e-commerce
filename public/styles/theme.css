@@ -56,6 +56,18 @@
         --clb-light: var(--clb-white);
         --clb-dark: oklch(0.09 0.01 285.17 / 1);
 
+        --clb-secondary-50: var(--clb-gray-50);
+        --clb-secondary-100: var(--clb-gray-100);
+        --clb-secondary-200: var(--clb-gray-200);
+        --clb-secondary-300: var(--clb-gray-300);
+        --clb-secondary-400: var(--clb-gray-400);
+        --clb-secondary-500: var(--clb-gray-500);
+        --clb-secondary-600: var(--clb-gray-600);
+        --clb-secondary-700: var(--clb-gray-700);
+        --clb-secondary-800: var(--clb-gray-800);
+        --clb-secondary-900: var(--clb-gray-900);
+        --clb-secondary-950: var(--clb-gray-950);
+
         --clb-heading-color: var(--clb-gray-800);
         --clb-body-color: var(--clb-gray-500);
 
@@ -84,6 +96,11 @@
         --clb-font-extrabold: var(--clb-fw-extrabold);
 
         --font-vazirmatn : 'vazirmatn';
+
+        /* --clb-bp-mobile: 576px;
+        --clb-pb-tablet: 768px;
+        --clb-bp-laptop: 1024px;
+        --clb-bp-desktop: 1280px;  */
 
     }
 }

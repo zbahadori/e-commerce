@@ -46,4 +46,19 @@
     .font-extrabold {
         font-weight: var(--clb-font-extrabold);
     }
+    .flex {
+        display: flex;
+    }
+
+    .items-center {
+        align-items: center;
+    }
+
+    .gap-1 {
+        gap: 1em;
+    }
+
+    .gap-1 {
+        gap: 2em;
+    }
 }
