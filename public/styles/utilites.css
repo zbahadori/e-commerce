@@ -22,4 +22,28 @@
     .text-3xl {
         font-size: var(--font-3xl);
     }
+
+    .font-light {
+        font-weight: var(--clb-font-light);
+    }
+
+    .font-regular {
+        font-weight: var(--clb-font-regular);
+    }
+
+    .font-medium {
+        font-weight: var(--clb-font-medium);
+    }
+
+    .font-semibold {
+        font-weight: var(--clb-font-semibold);
+    }
+
+    .font-bold {
+        font-weight: var(--clb-font-bold);
+    }
+
+    .font-extrabold {
+        font-weight: var(--clb-font-extrabold);
+    }
 }

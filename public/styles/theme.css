@@ -21,6 +21,17 @@
         --font-size-base-min: calc(1rem * var(--font-scale-sm));
         --font-size-base-mid: calc(1rem * var(--font-scale-md));
         --font-size-base-max: calc(1rem * var(--font-scale-lg));
+
+        --clb-fw-thin: 100;
+        --clb-fw-extralight: 200;
+        --clb-fw-light: 300;
+        --clb-fw-regular: 400;
+        --clb-fw-medium: 500;
+        --clb-fw-semibold: 600;
+        --clb-fw-bold: 700;
+        --clb-fw-extrabold: 800;
+        --clb-fw-black: 900;
+        --clb-fw-ultrablack: 950;
     }
 
     /* Semantic variables */
@@ -50,6 +61,13 @@
         --font-xl: calc(var(--font-size-base) * var(--font-scale-xl));
         --font-xxl: calc(var(--font-size-base) * var(--font-scale-xxl));
         --font-3xl: calc(var(--font-size-base) * var(--font-scale-3xl));
+
+        --clb-font-light: var(--clb-fw-light);
+        --clb-font-regular: var(--clb-fw-regular);
+        --clb-font-medium: var(--clb-fw-medium);
+        --clb-font-semibold: var(--clb-fw-semibold);
+        --clb-font-bold: var(--clb-fw-bold);
+        --clb-font-extrabold: var(--clb-fw-extrabold);
 
         --font-vazirmatn : 'vazirmatn';
 
