@@ -9,7 +9,18 @@
         --clb-green: oklch(0.68 0.15 154.01 / 1);
         --clb-black: oklch(0 0 0 / 1);
         --clb-white: oklch(1 0 0 / 1);
-        --clb-gray: oklch(0.55 0.02 264.40 / 1);
+
+        --clb-gray-50: oklch(0.95 0.02 262.88 / 1);
+        --clb-gray-100: oklch(0.88 0.02 262.88 / 1);
+        --clb-gray-200: oklch(0.75 0.02 262.88 / 1);
+        --clb-gray-300: oklch(0.65 0.02 262.88 / 1);
+        --clb-gray-400: oklch(0.55 0.02 262.88 / 1);
+        --clb-gray-500: oklch(0.45 0.02 262.88 / 1);
+        --clb-gray-600: oklch(0.38 0.02 262.88 / 1);
+        --clb-gray-700: oklch(0.30 0.02 262.88 / 1);
+        --clb-gray-800: oklch(0.24 0.02 262.88 / 1);
+        --clb-gray-900: oklch(0.18 0.02 262.88 / 1);
+        --clb-gray-950: oklch(0.14 0.02 262.88 / 1);
 
         --font-scale-sm: 0.875;
         --font-scale-md: 1;
@@ -37,13 +48,16 @@
     /* Semantic variables */
     :root {
         --clb-primary: var(--clb-pink);
-        --clb-secondary: var(--clb-gray);
+        --clb-secondary: var(--clb-gray-500);
         --clb-success: var(--clb-green);
         --clb-info: var(--clb-blue);
         --clb-warning: var(--clb-yellow);
         --clb-danger: var(--clb-red);
         --clb-light: var(--clb-white);
         --clb-dark: oklch(0.09 0.01 285.17 / 1);
+
+        --clb-heading-color: var(--clb-gray-800);
+        --clb-body-color: var(--clb-gray-500);
 
         --container-xs: 46rem; /* 736px */
         --container-sm: 64rem; /* 1024px */
