@@ -11,25 +11,94 @@
     <header class="header container text-secondary-600">
 
     <div class="flex items-center gap-1">
-        <i class="header__nav-toggle clb-menu text-xxl"></i>
-      <img class="header__lang" src="/public/images/en-us.png" width="20px"/>
+      <i class="header__nav-toggle clb-menu text-xxl"></i>
+      <div class="dropdown header__lang">
+        <button  type="button" popovertarget="langDropdown" id="langBtn">
+          <img src="/public/images/en-us.png" width="20px" />
+        </button>
+        <ul id="langDropdown" anchor="langBtn" popover>
+          <li>
+            <button type="button" class="dropdown__item">
+              <img class="header__lang" src="/public/images/en-uk.png" width="20px" />
+              <span>انگلیسی</span>
+              <i class="dropdown__item-active-indicator clb-check"></i>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="dropdown__item">
+              <img class="header__lang" src="/public/images/en-us.png" width="20px" />
+              <span>آمریکایی</span>
+              <i class="dropdown__item-active-indicator clb-check"></i>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="dropdown__item">
+              <img class="header__lang" src="/public/images/fr.png" width="20px" />
+              <span>فرانسوی</span>
+              <i class="dropdown__item-active-indicator clb-check"></i>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="dropdown__item active">
+              <img class="header__lang" src="/public/images/de.png" width="20px" />
+              <span>هلندی</span>
+              <i class="dropdown__item-active-indicator clb-check"></i>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="dropdown__item">
+              <img class="header__lang" src="/public/images/it.png" width="20px" />
+              <span>ایتالیایی</span>
+              <i class="dropdown__item-active-indicator clb-check"></i>
+            </button>
+          </li>
+        </ul>
+
+      </div>
     </div>
-    
 
     <!-- Navbar brand (Logo) -->
-   <a class="header__logo" href="https://classbon.com">
+    <a class="header__logo" href="https://classbon.com">
       <img src="/public/images/logo.png" width="140" />
     </a>
 
     <!-- Button group -->
     <div class="header__actions">
-      <i class="clb-sun"></i>
+          <div class="dropdown">
+        <button type="button" id="themeBtn" popovertarget="themeDropdown">
+          <i class="clb-sun"></i>
+        </button>
+        <ul id="themeDropdown" anchor="themeBtn" popover>
+          <li>
+            <button type="button" class="dropdown__item">
+              <i class="clb-sun"></i>
+              <span>روشن</span>
+              <i class="dropdown__item-active-indicator clb-check"></i>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="dropdown__item active">
+              <i class="clb-moon"></i>
+              <span>تاریک</span>
+              <i class="dropdown__item-active-indicator clb-check"></i>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="dropdown__item ">
+              <i class="clb-auto"></i>
+              <span>اتوماتیک</span>
+              <i class="dropdown__item-active-indicator clb-check"></i>
+            </button>
+          </li>
+        </ul>
+
+      </div>
       <i class="clb-search"></i>
       <i class="clb-user"></i>
       <i class="clb-shopping-bag"></i>
     </div>
 
-  </header>
+    </header>
     <main>
       <div class="container">
         <h1 class="text-xxl font-bold">تایتل</h1>
