@@ -1,5 +1,5 @@
-@layer modules{
-    .dropdown{
+@layer modules {
+    .dropdown {
         --dropdown-bg: var(--clb-light);
         --dropdown-radius: 0.5rem;
         --dropdown-padding: 0.75rem;
@@ -14,7 +14,28 @@
         --dropdown-item-padding: 0.625em 0.75em;
         --dropdown-item-radius: 0.5em;
 
-        > ul{
+        >button {
+            all: unset;
+            display: flex;
+            align-items: center;
+            gap: 0.3em;
+            /* anchor-name: --dropdown-el; */
+
+            &::after {
+                content: '';
+                display: inline-block;
+                height: 1em;
+                width: 1em;
+                background-color: currentColor;
+                mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' xml:space='preserve' viewBox='0 0 24 24'%3E%3Cpath d='M5.4 8.8c.3-.3.9-.3 1.2 0l5.4 5.4 5.4-5.4c.3-.3.9-.3 1.2 0s.3.9 0 1.2l-6 6c-.3.3-.9.3-1.2 0l-6-6c-.4-.3-.4-.8 0-1.2' style='fill-rule:evenodd;clip-rule:evenodd'/%3E%3C/svg%3E");
+
+            }
+        }
+
+
+
+
+        >ul {
             /* position: absolute; */
             min-inline-size: var(--dropdown-min-width);
             background-color: var(--dropdown-bg);
@@ -26,6 +47,13 @@
             line-height: 1.5;
             padding: var(--dropdown-padding);
 
+            transition-behavior: allow-discrete;
+            transition: opacity 0.2s ease, transform 0.2s ease-in-out;
+
+            /* position-anchor: --dropdown-el; */
+            position-area: block-end inline-start;
+            position-try-fallbacks: flip-inline;
+
             .dropdown__item {
                 all: unset;
                 display: flex;
@@ -36,20 +64,35 @@
                 cursor: pointer;
                 border-radius: var(--dropdown-item-radius);
 
-                &.active{
+
+                &.active {
                     background-color: var(--dropdown-item-active);
-                    .dropdown__item-active-indicator{
-                    display: inline-block;
-                }
+
+                    .dropdown__item-active-indicator {
+                        display: inline-block;
+                    }
                 }
 
-                .dropdown__item-active-indicator{
+
+                .dropdown__item-active-indicator {
                     display: none;
                     margin-inline-start: auto;
                 }
+
             }
-            
+
+            &[popover] {
+                margin: 0;
+
+                &:popover-open {
+                    opacity: 1;
+
+                    @starting-style {
+                        opacity: 0;
+                        transform: translateY(0.5em);
+                    }
+                }
+            }
         }
     }
 }
-
